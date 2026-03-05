@@ -1,36 +1,63 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Pathly – AI Future Lab for Students
 
-## Getting Started
+Pathly is a premium, AI-powered EdTech platform designed for students from Class 6–12. It combines modern glassmorphism design with advanced interactive modules for career exploration and skill development.
 
-First, run the development server:
+## 🚀 Key Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+### 1. Career Simulation Module
+- **Interactive Scenarios**: Step into roles like Doctor, Software Developer, IAS Officer, Engineer, Entrepreneur, and Scientist.
+- **Decision Trees**: Every choice impacts your score in Problem Solving, Decision Making, Empathy, and Logic.
+- **AI Feedback**: Real-time evaluation of your decisions with detailed performance reports.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2. AI Tutor Module
+- **Context-Aware Learning**: AI understands your class level (6-12) and simplifies complex topics.
+- **Interactive Tools**: Buttons for "Explain Simply", "Give Examples", and "Quiz Me".
+- **Dynamic Quiz Generation**: Test your knowledge on any subject instantly.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 3. Skill Assessment Module
+- **Comprehensive Testing**: 5 core categories including Logical Reasoning, Creativity, Leadership, Communication, and Analytical Thinking.
+- **Career Matching Engine**: Advanced algorithm that suggests the best career paths based on your test results.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 4. Future Skills Lab
+- **Structured Modules**: AI Basics, Entrepreneurship, Financial Literacy, Coding, and more.
+- **Interactive Challenges**: Lessons followed by mini-challenges to award XP and badges.
 
-## Learn More
+### 5. Student Dashboard & Profile
+- **Gamification**: XP points, levels, and achievement badges to keep students motivated.
+- **Progress Tracking**: Visual indicators for all learning activities.
+- **PDF Career Reports**: Downloadable professional reports summarising simulations and skills.
 
-To learn more about Next.js, take a look at the following resources:
+## 🛠️ Tech Stack
+- **Frontend**: Next.js 14 (App Router), React, Framer Motion
+- **Styling**: Vanilla CSS (Custom Glassmorphism System)
+- **Backend/Auth**: Supabase (PostgreSQL)
+- **AI**: Integration ready for OpenAI or any GPT-compatible API
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📦 Setup Instructions
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. **Environment Setup**:
+   - Copy `.env.local.example` to `.env.local`
+   - Fill in your Supabase tokens (URL and Anon Key)
 
-## Deploy on Vercel
+2. **Database Setup**:
+   - Go to your Supabase Dashboard
+   - Open the SQL Editor
+   - Copy and run the contents of the `supabase_schema.sql` (Check artifacts directory)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+3. **Install Dependencies**:
+   ```bash
+   npm install
+   ```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+4. **Run Development Server**:
+   ```bash
+   npm run dev
+   ```
+
+## 📂 Folder Structure
+- `src/app`: Next.js pages and layouts (auth, dashboard, modules)
+- `src/components`: Shared UI components (Navbar, Sidebar, etc.)
+- `src/data`: Static datasets for simulations, skills, and labs
+- `src/context`: Auth state management
+- `src/lib`: Database client configurations
+- `src/app/globals.css`: Core design system
